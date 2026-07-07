@@ -9,33 +9,43 @@
 <body class="bg-white text-gray-800">
 
   <!-- Header -->
-  <header>
-    <nav class="flex flex-col sm:flex-row items-center justify-between p-4 bg-slate-800 text-white">
-      <h1 class="text-xl font-bold mb-2 sm:mb-0">WebDev Today</h1>
-      <ul class="flex flex-col sm:flex-row gap-2 sm:gap-6 text-center">
-        <li><a href="#home" class="hover:text-slate-300">Home</a></li>
-        <li><a href="#about" class="hover:text-slate-300">About</a></li>
-        <li><a href="#contact" class="hover:text-slate-300">Contact</a></li>
+  <header class="shadow-md sticky top-0 z-10">
+    <nav class="flex flex-col sm:flex-row items-center justify-between p-4 bg-gradient-to-r from-slate-800 to-slate-700 text-white">
+      <h1 class="text-xl md:text-2xl font-bold mb-3 sm:mb-0 tracking-wide">WebDev Today</h1>
+      <ul class="flex flex-col sm:flex-row gap-3 sm:gap-8 text-center font-medium">
+        <li><a href="#home" class="hover:text-sky-300 transition-colors">Home</a></li>
+        <li><a href="#about" class="hover:text-sky-300 transition-colors">About</a></li>
+        <li><a href="#contact" class="hover:text-sky-300 transition-colors">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- Main content -->
-  <main id="home" class="p-6 max-w-3xl mx-auto">
-    <h2 class="text-2xl font-semibold mb-4">Modern Web Development</h2>
-    <p class="leading-relaxed">
-      Modern web development focuses on building fast, responsive, and accessible
-      websites that work well on any device. Developers rely on tools like CSS
-      frameworks, version control systems, and component-based front-end
-      libraries to create sites that are easier to maintain and scale.
-      Mobile-first design has become the standard, ensuring that a page looks
-      great whether it's viewed on a phone, tablet, or desktop screen.
-    </p>
+  <main id="home" class="grid grid-cols-1 md:grid-cols-3 gap-6 p-6 md:p-10 max-w-5xl mx-auto">
+    <section class="md:col-span-2 bg-slate-50 rounded-xl shadow-sm p-6 md:p-8">
+      <h2 class="text-2xl md:text-3xl font-semibold mb-4 text-slate-800">Modern Web Development</h2>
+      <p class="leading-relaxed text-slate-600">
+        Modern web development focuses on building fast, responsive, and accessible
+        websites that work well on any device. Developers rely on tools like CSS
+        frameworks, version control systems, and component-based front-end
+        libraries to create sites that are easier to maintain and scale.
+        Mobile-first design has become the standard, ensuring that a page looks
+        great whether it's viewed on a phone, tablet, or desktop screen.
+      </p>
+    </section>
+    <aside id="about" class="bg-sky-50 rounded-xl shadow-sm p-6 border border-sky-100">
+      <h3 class="text-lg font-semibold mb-2 text-slate-800">Why It Matters</h3>
+      <ul class="list-disc list-inside text-slate-600 space-y-1 text-sm">
+        <li>Faster development with reusable utilities</li>
+        <li>Consistent, responsive layouts</li>
+        <li>Easier team collaboration via Git</li>
+      </ul>
+    </aside>
   </main>
 
   <!-- Footer -->
-  <footer class="bg-slate-800 text-white text-center p-4 mt-6">
-    <p>&copy; 2026 WebDev Today. All rights reserved.</p>
+  <footer id="contact" class="bg-gradient-to-r from-slate-800 to-slate-700 text-white text-center p-6 mt-6">
+    <p class="text-sm md:text-base">&copy; 2026 WebDev Today. All rights reserved.</p>
   </footer>
 
 </body>
